@@ -1,1 +1,1 @@
-Testing Piramyd
+Testing Pyramid
