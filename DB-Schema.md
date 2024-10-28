@@ -1,0 +1,1 @@
+Use [Hackolade](https://hackolade.com/) DB modeling tool to design the DB schema.
