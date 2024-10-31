@@ -25,6 +25,15 @@ Follow the below steps to containerize and run the app
 
 
 ## Step 6: CI/CD
+* The developer pushed the code in Git
+* The Git webhooks triggers Jenkin pipeline
+* The Jenkins runs the Build, Junit, Integration Testing, Performance Testing, Static security analysis tool
+* Once all the steps are successful, it generates release fitness reports
+* Then push the artifact in JFrog Artifactory
+* Helm downloads the app artifact and helm chart from enterprise chat repository.
+* It interacts with Kube API servers and execute the charts
+* The App gets deployed in Pods.
+
 ![image](https://github.com/user-attachments/assets/869a4713-4a13-4333-9b95-3dd27693032a)
 
 ## Step 7: App Integration
