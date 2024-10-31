@@ -9,6 +9,9 @@ The API has been build using Springboot and H2 DB. The code base contains requir
 ## Step 3: Provide Instrumentation of your API (Observability)
 There are healthcheck, readiness, liveness actuator endponts configured to provide observability matrix. Along with that, there will be DataDog agent configured, that will monitor the service, dependent services, DB and any other service components and generate the dashboard with SLO, SLI and error budget. The log will be send as JSON log to Kibana and will be available in Kibana via Central logging system. 
 
+![image](https://github.com/user-attachments/assets/1a70cd58-a904-4fba-8bb6-c422fc4c9242)
+
+
 ## Step 4: Containerization
 Follow the below steps to containerize and run the app
 
