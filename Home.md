@@ -4,7 +4,7 @@ Welcome to the customer-service wiki! Please read this page for detailed informa
 The API has been build using Springboot and H2 DB. The code base contains required configurations for DB schema creation, connection parameters etc. Refer the [Wiki section](https://github.com/projectDiscover/customer-service/wiki/DB-Schema) for DB schema details.
 
 ## Step 2: Integration and/or Acceptance Testing
-
+The integration testing can be done using BDD technologies like Cucumber, Gherkins etc. Where feature files will be written for various test cases. The BDDs will be executed from the pipeline using the shell script.
 
 ## Step 3: Provide Instrumentation of your API (Observability)
 There are healthcheck, readiness, liveness actuator endponts configured to provide observability matrix. Along with that, there will be DataDog agent configured, that will monitor the service, dependent services, DB and any other service components and generate the dashboard with SLO, SLI and error budget. The log will be send as JSON log to Kibana and will be available in Kibana via Central logging system. 
