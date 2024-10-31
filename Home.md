@@ -12,7 +12,7 @@ There are healthcheck, readiness, liveness actuator endponts configured to provi
 ![image](https://github.com/user-attachments/assets/1a70cd58-a904-4fba-8bb6-c422fc4c9242)
 
 
-## Step 4: Containerization
+## Step 4 & 5: Containerization
 Follow the below steps to containerize and run the app
 
 * Build the image using - $ ./gradlew bootBuildImage --imageName=payments/customer-service-app:latest
