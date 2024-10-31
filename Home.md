@@ -23,3 +23,9 @@ Follow the below steps to containerize and run the app
 
 * Stop the container: $ docker stop customer-service-app
 
+
+## Step 6: CI/CD
+![image](https://github.com/user-attachments/assets/869a4713-4a13-4333-9b95-3dd27693032a)
+
+## Step 7: App Integration
+
