@@ -28,4 +28,4 @@ Follow the below steps to containerize and run the app
 ![image](https://github.com/user-attachments/assets/869a4713-4a13-4333-9b95-3dd27693032a)
 
 ## Step 7: App Integration
-
+The consumer module is available in repo [here](https://github.com/projectDiscover/customer-service/tree/main/customer-service-consumer).
