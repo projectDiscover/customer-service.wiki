@@ -1,6 +1,6 @@
 # Ops readiness checklist
 
-* Solvability
+* Observability
 * Monitoring
 * Alerting/Dashboard
 * Centralized logging
